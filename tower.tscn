@@ -8,6 +8,8 @@ size = Vector2(277, 659)
 
 [node name="tower" type="StaticBody2D" unique_id=674336662]
 process_mode = 3
+position = Vector2(3, 199)
+scale = Vector2(1, 2.91)
 script = ExtResource("1_vedim")
 metadata/_edit_group_ = true
 

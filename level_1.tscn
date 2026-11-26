@@ -10,7 +10,7 @@ metadata/_edit_vertical_guides_ = [1246.0]
 metadata/_edit_horizontal_guides_ = [422.0]
 
 [node name="tower" parent="." unique_id=674336662 instance=ExtResource("1_hn12h")]
-position = Vector2(1091, 62)
+position = Vector2(964, 199)
 
 [node name="Spawner" parent="." unique_id=2116658394 instance=ExtResource("3_hn12h")]
 position = Vector2(-1, -5)
