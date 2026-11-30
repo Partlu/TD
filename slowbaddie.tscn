@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://rsxhbcyh55nb"]
+
+[ext_resource type="Script" uid="uid://bm0ilwhb0elbx" path="res://slowbaddie.gd" id="1_nk1fr"]
+[ext_resource type="Texture2D" uid="uid://bfnwfj1ixhuha" path="res://character_beige_walk_a.png" id="2_cuw1y"]
+[ext_resource type="Texture2D" uid="uid://cohcqgyovtoyu" path="res://character_beige_walk_b.png" id="3_uwitc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q6bmp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cuw1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_uwitc")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q6bmp"]
+size = Vector2(53, 59)
+
+[node name="Slowbaddie" type="Area2D" unique_id=184526722]
+script = ExtResource("1_nk1fr")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1364073880]
+scale = Vector2(0.50390625, 0.5078125)
+sprite_frames = SubResource("SpriteFrames_q6bmp")
+frame_progress = 0.6752447
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1332784515]
+position = Vector2(-0.5, 2.5)
+shape = SubResource("RectangleShape2D_q6bmp")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

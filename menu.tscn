@@ -10,10 +10,10 @@ process_mode = 3
 script = ExtResource("1_lti8b")
 
 [node name="Panel" type="Panel" parent="." unique_id=1280737070]
-offset_left = 317.0
-offset_top = 142.0
-offset_right = 819.0
-offset_bottom = 448.0
+offset_left = 293.0
+offset_top = 6.0
+offset_right = 783.0
+offset_bottom = 249.0
 
 [node name="title" type="Label" parent="Panel" unique_id=292996045]
 layout_mode = 0
@@ -28,22 +28,22 @@ label_settings = SubResource("LabelSettings_c1fkk")
 layout_mode = 0
 offset_left = 15.0
 offset_top = 92.0
-offset_right = 194.0
-offset_bottom = 232.0
+offset_right = 477.0
+offset_bottom = 233.0
 
 [node name="buyhealth" type="Button" parent="Panel/VBoxContainer" unique_id=532553279]
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
-text = "Buy Health"
+text = "Buy Health (20)"
 
 [node name="slowenemies" type="Button" parent="Panel/VBoxContainer" unique_id=400646222]
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
-text = "Slow Enemies"
+text = "Slow Enemies (25)"
 
 [node name="slowspawn" type="Button" parent="Panel/VBoxContainer" unique_id=392257380]
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
-text = "Slow Spawn"
+text = "Slow Spawn (30)"
 
 [connection signal="pressed" from="Panel/VBoxContainer/buyhealth" to="." method="_on_buyhealth_pressed"]

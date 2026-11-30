@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dpwpgkug0hh1g"]
+
+[ext_resource type="Script" uid="uid://odytk2t7av4m" path="res://slowspawner.gd" id="1_en0qb"]
+
+[node name="Slowspawner" type="Node2D" unique_id=1328803410]
+script = ExtResource("1_en0qb")
+
+[node name="Timer" type="Timer" parent="." unique_id=726826259]
+wait_time = 5.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
