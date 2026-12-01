@@ -11,6 +11,7 @@ func _ready() -> void:
 # Move the Baddie
 func _process(delta: float) -> void:
 	position.x = position.x + movespeed
+	$Health.text = str(health)
 
 #Check if baddie has been clicked on
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:

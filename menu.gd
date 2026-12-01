@@ -15,5 +15,5 @@ func _process(delta: float) -> void:
 
 func _on_buyhealth_pressed() -> void:
 	if tower.score >= 15:
-		tower.health += 10
+		tower.health += 15
 		tower.score -= 15
