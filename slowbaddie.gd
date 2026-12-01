@@ -19,7 +19,7 @@ func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
 	if event.is_action_pressed("kill"):
 		health -= 1
 	if health <= 0:
-		tower.score += 2
+		tower.score += 3
 		queue_free()
 		
 #check if baddie hit a Physics Body, except now it takes even more clicks.

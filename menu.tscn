@@ -34,12 +34,12 @@ offset_bottom = 233.0
 [node name="buyhealth" type="Button" parent="Panel/VBoxContainer" unique_id=532553279]
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
-text = "Buy Health (20)"
+text = "Buy Health (15)"
 
 [node name="slowenemies" type="Button" parent="Panel/VBoxContainer" unique_id=400646222]
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
-text = "Slow Enemies (25)"
+text = "Slow Enemies (20)"
 
 [node name="slowspawn" type="Button" parent="Panel/VBoxContainer" unique_id=392257380]
 layout_mode = 2

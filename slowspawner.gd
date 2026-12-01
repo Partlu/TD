@@ -10,7 +10,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-func _on_timer_timeout() -> void:
+func _on_timeforslowguys_timeout() -> void:
 	var newslowbaddie = slowbaddie.instantiate()
 	add_child(newslowbaddie)
 	newslowbaddie.position.y = randi_range(0,1920)

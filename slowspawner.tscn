@@ -5,7 +5,7 @@
 [node name="Slowspawner" type="Node2D" unique_id=1328803410]
 script = ExtResource("1_en0qb")
 
-[node name="Timer" type="Timer" parent="." unique_id=726826259]
-wait_time = 5.0
+[node name="Timeforslowguys" type="Timer" parent="." unique_id=726826259]
+autostart = true
 
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timeforslowguys" to="." method="_on_timeforslowguys_timeout"]

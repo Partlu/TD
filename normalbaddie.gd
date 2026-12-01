@@ -1,6 +1,7 @@
 extends Area2D
 
 var movespeed = 5
+var health = 2
 var tower
 
 # Called when the node enters the scene tree for the first time.
@@ -15,10 +16,12 @@ func _process(delta: float) -> void:
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
 	#use if event rather than if Input to avoid double counting mouse click
 	if event.is_action_pressed("kill"):
+		health -= 1
+	if health <= 0:
 		tower.score += 1
 		queue_free()
 		
 #check if baddie hit a Physics Body
 func _on_body_entered(body: Node2D) -> void:
-	body.health -= 1
+	body.health -= 2
 	queue_free()

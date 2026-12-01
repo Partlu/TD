@@ -14,6 +14,6 @@ func _process(delta: float) -> void:
 		get_tree().paused = !get_tree().paused
 
 func _on_buyhealth_pressed() -> void:
-	if tower.score >= 20:
+	if tower.score >= 15:
 		tower.health += 10
-		tower.score -= 20
+		tower.score -= 15

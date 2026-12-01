@@ -7,14 +7,15 @@
 [ext_resource type="PackedScene" uid="uid://bo0r7ir8aew6j" path="res://healthstats.tscn" id="4_ihfcg"]
 [ext_resource type="PackedScene" uid="uid://capsfoul5b4r6" path="res://menu.tscn" id="4_rka8t"]
 [ext_resource type="PackedScene" uid="uid://dpwpgkug0hh1g" path="res://slowspawner.tscn" id="5_j7kpp"]
+[ext_resource type="PackedScene" uid="uid://cnl8np7vx3i6o" path="res://fastspawner.tscn" id="8_bjebc"]
 
 [node name="level1" type="Node2D" unique_id=615840620]
 metadata/_edit_vertical_guides_ = [1246.0]
 metadata/_edit_horizontal_guides_ = [422.0]
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1722716309]
-position = Vector2(539, 958.75)
-scale = Vector2(1.4567566, 4.663017)
+position = Vector2(539, 960.25)
+scale = Vector2(1.4567566, 4.670316)
 texture = ExtResource("1_rka8t")
 
 [node name="tower" parent="." unique_id=674336662 instance=ExtResource("1_hn12h")]
@@ -38,3 +39,5 @@ unique_name_in_owner = true
 
 [node name="menu" parent="." unique_id=1368585851 instance=ExtResource("4_rka8t")]
 visible = false
+
+[node name="Fastspawner" parent="." unique_id=573161694 instance=ExtResource("8_bjebc")]

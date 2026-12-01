@@ -21,16 +21,29 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q6bmp"]
 size = Vector2(53, 59)
 
+[sub_resource type="LabelSettings" id="LabelSettings_q6bmp"]
+font_color = Color(1, 0, 0, 1)
+
 [node name="Slowbaddie" type="Area2D" unique_id=184526722]
 script = ExtResource("1_nk1fr")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1364073880]
 scale = Vector2(0.50390625, 0.5078125)
 sprite_frames = SubResource("SpriteFrames_q6bmp")
+autoplay = "default"
 frame_progress = 0.6752447
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1332784515]
 position = Vector2(-0.5, 2.5)
 shape = SubResource("RectangleShape2D_q6bmp")
 
+[node name="Health" type="Label" parent="." unique_id=858469797]
+offset_left = -5.0
+offset_top = -39.0
+offset_right = 5.0
+offset_bottom = -16.0
+text = "3"
+label_settings = SubResource("LabelSettings_q6bmp")
+
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="input_event" from="." to="." method="_on_input_event"]

@@ -21,6 +21,10 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c1fkk"]
 size = Vector2(128, 129)
 
+[sub_resource type="LabelSettings" id="LabelSettings_d8mrm"]
+font_size = 30
+font_color = Color(1, 0, 0, 1)
+
 [node name="normalbaddie" type="Area2D" unique_id=1087349001]
 scale = Vector2(0.5, 0.5)
 script = ExtResource("1_5amsm")
@@ -34,6 +38,14 @@ frame_progress = 0.38309404
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=762466520]
 position = Vector2(0, -1.5)
 shape = SubResource("RectangleShape2D_c1fkk")
+
+[node name="Health" type="Label" parent="." unique_id=329164233]
+offset_left = -10.0
+offset_top = -108.0
+offset_right = 7.0
+offset_bottom = -66.0
+text = "2"
+label_settings = SubResource("LabelSettings_d8mrm")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="input_event" from="." to="." method="_on_input_event"]
