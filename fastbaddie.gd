@@ -1,6 +1,5 @@
 extends Area2D
 
-var movespeed = 7.5
 var tower
 #basically the same as normal baddie except weaker but faster
 # Called when the node enters the scene tree for the first time.
@@ -9,7 +8,7 @@ func _ready() -> void:
 
 # Move the Baddie
 func _process(delta: float) -> void:
-	position.x = position.x + movespeed
+	position.x = position.x + Globalvars.fastmovespeed
 
 #Check if baddie has been clicked on
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:

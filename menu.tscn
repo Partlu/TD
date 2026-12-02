@@ -39,11 +39,12 @@ text = "Buy Health (15)"
 [node name="slowenemies" type="Button" parent="Panel/VBoxContainer" unique_id=400646222]
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
-text = "Slow Enemies (20)"
+text = "Slow Enemies (30)"
 
 [node name="slowspawn" type="Button" parent="Panel/VBoxContainer" unique_id=392257380]
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
-text = "Slow Spawn (30)"
+text = "Slow Spawn (45)"
 
 [connection signal="pressed" from="Panel/VBoxContainer/buyhealth" to="." method="_on_buyhealth_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/slowenemies" to="." method="_on_slowenemies_pressed"]
