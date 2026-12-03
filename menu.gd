@@ -2,10 +2,12 @@ extends CanvasLayer
 
 var tower
 var purchasedmovespeed = 0
+var purchasedslowspawn = 0
 var normalmovespeed
 var slowmovespeed
 var fastmovespeed
 var purchasevisible
+var purchasevis
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	tower = get_parent().get_node("tower")
@@ -31,3 +33,10 @@ func _on_slowenemies_pressed() -> void:
 		purchasedmovespeed += 1
 	if purchasedmovespeed == 1:
 		purchasevisible.visible = false
+
+func _on_slowspawn_pressed() -> void:
+	if tower.score >= 45 and purchasedslowspawn == 0:
+		tower.score -= 45
+		purchasedslowspawn += 1
+	if purchasedslowspawn == 1:
+		purchasevis.visible = false

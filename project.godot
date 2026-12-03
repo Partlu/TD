@@ -10,10 +10,10 @@ config_version=5
 
 [application]
 
-config/name="Block D TD"
-run/main_scene="res://level_1.tscn"
+config/name="Walking Disasters"
+run/main_scene="uid://csarjy5uvxmlp"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://qwxppwnukprw"
 
 [autoload]
 

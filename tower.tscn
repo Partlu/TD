@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cfjjplpnh4cy8"]
 
-[ext_resource type="Texture2D" uid="uid://bs1cg036l3nqr" path="res://icon.svg" id="1_k1sas"]
 [ext_resource type="Script" uid="uid://ckskvcnbuy3kd" path="res://tower.gd" id="1_vedim"]
+[ext_resource type="Texture2D" uid="uid://cjgccfdqrw7ad" path="res://castle-towers-high-png.png" id="2_vedim"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c1fkk"]
 size = Vector2(277, 659)
@@ -14,9 +14,9 @@ script = ExtResource("1_vedim")
 metadata/_edit_group_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1854610696]
-position = Vector2(-21, 262)
-scale = Vector2(2.1, 5.1399975)
-texture = ExtResource("1_k1sas")
+position = Vector2(-23, 261.34015)
+scale = Vector2(1.164557, 1.0166093)
+texture = ExtResource("2_vedim")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=950883654]
 position = Vector2(-23.5, 261.5)

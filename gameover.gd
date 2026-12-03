@@ -13,3 +13,9 @@ func _process(delta: float) -> void:
 #upon pressing the button, it goes back to level 1
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://level_1.tscn")
+
+func _on_button_2_pressed() -> void:
+	get_tree().change_scene_to_file("res://main_menu.tscn")
+
+func _on_button_3_pressed() -> void:
+	get_tree().quit()
