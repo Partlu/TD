@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bqgq8n3jyeqbv"]
+
+[ext_resource type="Script" uid="uid://dkwserxwivxcs" path="res://bossspawner.gd" id="1_xfejv"]
+
+[node name="Bossspawner" type="Node2D" unique_id=1983561477]
+script = ExtResource("1_xfejv")
+
+[node name="Timer" type="Timer" parent="." unique_id=854635367]
+wait_time = 60.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

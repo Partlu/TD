@@ -12,6 +12,7 @@ var purchasevis
 func _ready() -> void:
 	tower = get_parent().get_node("tower")
 	purchasevisible = get_node("Panel/VBoxContainer/slowenemies")
+	purchasevis = get_node("Panel/VBoxContainer/slowspawn")
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("togglemenu"):
@@ -35,8 +36,9 @@ func _on_slowenemies_pressed() -> void:
 		purchasevisible.visible = false
 
 func _on_slowspawn_pressed() -> void:
-	if tower.score >= 45 and purchasedslowspawn == 0:
-		tower.score -= 45
+	if tower.score >= 0 and purchasedslowspawn == 0:
+		tower.score -= 0
 		purchasedslowspawn += 1
+		Globalvars.spawntimerpurchase = true
 	if purchasedslowspawn == 1:
 		purchasevis.visible = false
