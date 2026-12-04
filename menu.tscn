@@ -48,3 +48,4 @@ text = "Slow Spawn (45)"
 
 [connection signal="pressed" from="Panel/VBoxContainer/buyhealth" to="." method="_on_buyhealth_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/slowenemies" to="." method="_on_slowenemies_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/slowspawn" to="." method="_on_slowspawn_pressed"]
