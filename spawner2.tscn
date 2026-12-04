@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bqvdr35g7q1d6"]
+
+[ext_resource type="Script" uid="uid://o4kvgjgoe3ek" path="res://spawner.gd" id="1_ldfyv"]
+
+[node name="Spawner" type="Node2D" unique_id=2116658394]
+script = ExtResource("1_ldfyv")
+
+[node name="Timer" type="Timer" parent="." unique_id=1397318745]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
