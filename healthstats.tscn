@@ -8,6 +8,13 @@ outline_size = 4
 [node name="statsbar" type="CanvasLayer" unique_id=928666827]
 process_mode = 3
 
+[node name="scorereq" type="Label" parent="." unique_id=649170510]
+offset_top = 66.0
+offset_right = 455.0
+offset_bottom = 179.0
+text = "Here is the score needed to win the level"
+label_settings = SubResource("LabelSettings_c1fkk")
+
 [node name="healthstats" type="Label" parent="." unique_id=76649438]
 offset_right = 455.0
 offset_bottom = 113.0
