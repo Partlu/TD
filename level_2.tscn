@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bqls0wfxpnsev"]
+
+[ext_resource type="Texture2D" uid="uid://dixdmt2i8vrp7" path="res://gives-sense-depth-texture-resembling-ocean-waves-flowing-desert-landscape-illustration-showing-vibrant-sunset-over-466786258.webp" id="1_jg0dc"]
+[ext_resource type="PackedScene" uid="uid://ci67mv7yokkvn" path="res://tower2.tscn" id="2_ehv2h"]
+[ext_resource type="PackedScene" uid="uid://bmai76r0hm8li" path="res://pausebuttonfortouchscreen.tscn" id="3_15wb7"]
+[ext_resource type="PackedScene" uid="uid://bqvdr35g7q1d6" path="res://spawner2.tscn" id="4_eoq84"]
+[ext_resource type="PackedScene" uid="uid://cq7083v36n11a" path="res://slowspawne2r.tscn" id="5_yl73a"]
+[ext_resource type="PackedScene" uid="uid://cnl8np7vx3i6o" path="res://fastspawner.tscn" id="6_xbcdb"]
+[ext_resource type="PackedScene" uid="uid://bank2gyuvjj2y" path="res://menu2.tscn" id="7_s77qv"]
+[ext_resource type="PackedScene" uid="uid://bo0r7ir8aew6j" path="res://healthstats.tscn" id="8_5hnhx"]
+[ext_resource type="PackedScene" uid="uid://ccx5336wpmohh" path="res://bossspawner2.tscn" id="9_ehv2h"]
+
+[node name="level2" type="Node2D" unique_id=1702048131]
+
+[node name="GivesSenseDepthTextureResemblingOceanWavesFlowingDesertLandscapeIllustrationShowingVibrantSunsetOver466786258" type="Sprite2D" parent="." unique_id=329703422]
+position = Vector2(584, 977.99994)
+scale = Vector2(1.49125, 4.407718)
+texture = ExtResource("1_jg0dc")
+
+[node name="tower" parent="." unique_id=674336662 instance=ExtResource("2_ehv2h")]
+position = Vector2(996, 286.99997)
+
+[node name="Pausebuttonfortouchscreen" parent="." unique_id=11886728 instance=ExtResource("3_15wb7")]
+position = Vector2(952, 1686)
+
+[node name="Spawner" parent="." unique_id=2116658394 instance=ExtResource("4_eoq84")]
+
+[node name="Slowspawner" parent="." unique_id=1328803410 instance=ExtResource("5_yl73a")]
+
+[node name="Fastspawner" parent="." unique_id=573161694 instance=ExtResource("6_xbcdb")]
+
+[node name="menu" parent="." unique_id=1368585851 instance=ExtResource("7_s77qv")]
+visible = false
+
+[node name="statsbar" parent="." unique_id=928666827 instance=ExtResource("8_5hnhx")]
+unique_name_in_owner = true
+
+[node name="Bossspawner" parent="." unique_id=1983561477 instance=ExtResource("9_ehv2h")]

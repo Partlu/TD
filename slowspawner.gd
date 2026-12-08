@@ -13,4 +13,4 @@ func _process(delta: float) -> void:
 func _on_timeforslowguys_timeout() -> void:
 	var newslowbaddie = slowbaddie.instantiate()
 	add_child(newslowbaddie)
-	newslowbaddie.position.y = randi_range(0,1920)
+	newslowbaddie.position.y = randi_range(250,1920)

@@ -13,4 +13,4 @@ func _process(delta: float) -> void:
 func _on_timer_timeout() -> void:
 	var newfastbaddie = fastbaddie.instantiate()
 	add_child(newfastbaddie)
-	newfastbaddie.position.y = randi_range(0,1920)
+	newfastbaddie.position.y = randi_range(250,1920)
