@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cnl8np7vx3i6o" path="res://fastspawner.tscn" id="6_xbcdb"]
 [ext_resource type="PackedScene" uid="uid://bank2gyuvjj2y" path="res://menu2.tscn" id="7_s77qv"]
 [ext_resource type="PackedScene" uid="uid://bo0r7ir8aew6j" path="res://healthstats.tscn" id="8_5hnhx"]
-[ext_resource type="PackedScene" uid="uid://bqgq8n3jyeqbv" path="res://bossspawner.tscn" id="9_ehv2h"]
+[ext_resource type="PackedScene" uid="uid://ccx5336wpmohh" path="res://bossspawner2.tscn" id="9_ehv2h"]
 
 [node name="level2" type="Node2D" unique_id=1702048131]
 
