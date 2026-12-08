@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://ssm1c03a5ds1"]
 
-[ext_resource type="Script" path="res://slpwbaddie2.gd" id="1_d12iw"]
 [ext_resource type="Texture2D" uid="uid://bfnwfj1ixhuha" path="res://character_beige_walk_a.png" id="2_xd2lw"]
 [ext_resource type="Texture2D" uid="uid://cohcqgyovtoyu" path="res://character_beige_walk_b.png" id="3_6suks"]
 
@@ -25,7 +24,6 @@ size = Vector2(53, 59)
 font_color = Color(1, 0, 0, 1)
 
 [node name="Slowbaddie" type="Area2D" unique_id=184526722]
-script = ExtResource("1_d12iw")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1364073880]
 scale = Vector2(0.50390625, 0.5078125)

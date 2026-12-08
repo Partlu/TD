@@ -8,10 +8,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Globalvars.spawntimerpurchase == true:
-		$Timeforslowguys.wait_time += 1.5
+	pass
 
 func _on_timeforslowguys_timeout() -> void:
 	var newslowbaddie = slowbaddie.instantiate()
 	add_child(newslowbaddie)
-	newslowbaddie.position.y = randi_range(0,1920)
+	newslowbaddie.position.y = randi_range(250,1920)

@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cfjjplpnh4cy8" path="res://tower.tscn" id="1_hn12h"]
 [ext_resource type="Texture2D" uid="uid://dv5qe3ecaj3hr" path="res://blank-nature-park-landscape-scene-daytime_1308-62625-ezgif.com-avif-to-png-converter.png" id="1_rka8t"]
-[ext_resource type="Texture2D" uid="uid://cuj0n6jiflorh" path="res://2371.png" id="3_5hph3"]
+[ext_resource type="PackedScene" uid="uid://bmai76r0hm8li" path="res://pausebuttonfortouchscreen.tscn" id="3_5rr72"]
 [ext_resource type="PackedScene" uid="uid://50scu1fqhkom" path="res://spawner.tscn" id="3_hn12h"]
 [ext_resource type="PackedScene" uid="uid://bo0r7ir8aew6j" path="res://healthstats.tscn" id="4_ihfcg"]
 [ext_resource type="PackedScene" uid="uid://capsfoul5b4r6" path="res://menu.tscn" id="4_rka8t"]
@@ -22,13 +22,8 @@ texture = ExtResource("1_rka8t")
 [node name="tower" parent="." unique_id=674336662 instance=ExtResource("1_hn12h")]
 position = Vector2(964, 199)
 
-[node name="Pausebuttonfortouchscreen" type="TouchScreenButton" parent="." unique_id=1489622854]
+[node name="Pausebuttonfortouchscreen" parent="." unique_id=11886728 instance=ExtResource("3_5rr72")]
 position = Vector2(912, 1770)
-scale = Vector2(0.31640625, 0.28320313)
-texture_normal = ExtResource("3_5hph3")
-texture_pressed = ExtResource("3_5hph3")
-action = "togglemenu"
-visibility_mode = 1
 
 [node name="Spawner" parent="." unique_id=2116658394 instance=ExtResource("3_hn12h")]
 position = Vector2(-1, -5)

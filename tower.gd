@@ -1,6 +1,6 @@
 extends StaticBody2D
 
-var health = 50
+var health = 45
 var score = 0
 
 # Called when the node enters the scene tree for the first time.

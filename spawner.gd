@@ -8,11 +8,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	print($Timer.wait_time)
-	if Globalvars.spawntimerpurchase == true:
-		$Timer.wait_time += 1.5
+	pass
 
 func _on_timer_timeout() -> void:
 	var newbaddie = baddie.instantiate()
 	add_child(newbaddie)
-	newbaddie.position.y = randi_range(0,1920)
+	newbaddie.position.y = randi_range(250,1920)
