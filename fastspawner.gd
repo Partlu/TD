@@ -1,6 +1,6 @@
 extends Node2D
 
-var fastbaddie = preload("res://fastbaddie.tscn")
+var fastbaddie = preload("res://fastbaddie_3.tscn")
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass

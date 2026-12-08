@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c2mbgvth5qy48"]
+
+[ext_resource type="Script" uid="uid://bp7glebac1v4s" path="res://boss_3_spawner.gd" id="1_t70py"]
+
+[node name="Boss3spawner" type="Node2D" unique_id=1983561477]
+script = ExtResource("1_t70py")
+
+[node name="Timer" type="Timer" parent="." unique_id=854635367]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

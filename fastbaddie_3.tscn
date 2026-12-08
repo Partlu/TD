@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cb6o4qt2fqcdp"]
+
+[ext_resource type="Script" uid="uid://dwifcaipxh372" path="res://fastbaddie_3.gd" id="1_vwv7s"]
+[ext_resource type="Texture2D" uid="uid://def4bti407gac" path="res://character_pink_walk_a.png" id="2_ethuo"]
+[ext_resource type="Texture2D" uid="uid://ebp37igbhqdg" path="res://character_pink_walk_b.png" id="3_2jmrh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q6bmp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ethuo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2jmrh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q6bmp"]
+size = Vector2(70, 62)
+
+[sub_resource type="LabelSettings" id="LabelSettings_hcd4j"]
+font_color = Color(1, 0, 0, 1)
+
+[node name="Fastbaddie3" type="Area2D" unique_id=655611195]
+script = ExtResource("1_vwv7s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=287716121]
+position = Vector2(0, 3.8146973e-06)
+scale = Vector2(0.4453125, 0.46875)
+sprite_frames = SubResource("SpriteFrames_q6bmp")
+autoplay = "default"
+frame_progress = 0.9767248
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=698650561]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_q6bmp")
+
+[node name="Health" type="Label" parent="." unique_id=1002858331]
+offset_left = -5.0
+offset_top = -40.0
+offset_right = 5.0
+offset_bottom = -17.0
+text = "1"
+label_settings = SubResource("LabelSettings_hcd4j")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="input_event" from="." to="." method="_on_input_event"]

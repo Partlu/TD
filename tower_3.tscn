@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://62q1bnee710q"]
+
+[ext_resource type="Script" uid="uid://cwf5euvqr0ffo" path="res://tower_3.gd" id="1_eb8cd"]
+[ext_resource type="Texture2D" uid="uid://cjgccfdqrw7ad" path="res://castle-towers-high-png.png" id="2_2upfw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c1fkk"]
+size = Vector2(277, 659)
+
+[node name="tower3" type="StaticBody2D" unique_id=674336662]
+process_mode = 3
+position = Vector2(3, 199)
+scale = Vector2(1, 2.91)
+script = ExtResource("1_eb8cd")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1854610696]
+position = Vector2(-23, 261.34015)
+scale = Vector2(1.164557, 1.0166093)
+texture = ExtResource("2_2upfw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=950883654]
+position = Vector2(-23.5, 261.5)
+shape = SubResource("RectangleShape2D_c1fkk")

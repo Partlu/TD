@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://kvpkqmaqnxl2"]
+
+[ext_resource type="Script" uid="uid://ba5vck2taa5m" path="res://boss_3.gd" id="1_flra0"]
+[ext_resource type="Texture2D" uid="uid://sfuh8yb4ex3w" path="res://slime_fire_walk_a.png" id="2_qd62g"]
+[ext_resource type="Texture2D" uid="uid://c0jglnhjrqija" path="res://slime_fire_walk_b.png" id="3_twuvv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q6bmp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qd62g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_twuvv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b82p8"]
+size = Vector2(589, 460)
+
+[sub_resource type="LabelSettings" id="LabelSettings_52aq1"]
+font_color = Color(1, 0, 0, 1)
+
+[node name="Boss3" type="Area2D" unique_id=1728439486]
+script = ExtResource("1_flra0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=435741196]
+scale = Vector2(8.316406, 7.6591787)
+sprite_frames = SubResource("SpriteFrames_q6bmp")
+autoplay = "default"
+frame_progress = 0.75715613
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=547183698]
+position = Vector2(-9.5, 42)
+shape = SubResource("RectangleShape2D_b82p8")
+
+[node name="Health" type="Label" parent="." unique_id=85679807]
+offset_left = -9.0
+offset_top = -54.0
+offset_right = 10.0
+offset_bottom = -31.0
+text = "70"
+label_settings = SubResource("LabelSettings_52aq1")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

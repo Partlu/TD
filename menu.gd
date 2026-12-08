@@ -41,7 +41,6 @@ func _on_slowspawn_pressed() -> void:
 	if tower.score >= 50 and purchasedslowspawn == 0:
 		tower.score -= 50
 		purchasedslowspawn += 1
-		Globalvars.spawntimerpurchase = true
 		spawnertimer.wait_time += 1.5
 		slowspawnertimer.wait_time += 1.5
 		fastspawnertimer.wait_time += 1.5

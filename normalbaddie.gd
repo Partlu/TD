@@ -2,11 +2,9 @@ extends Area2D
 
 var health = 2
 var tower
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	tower = get_parent().get_parent().get_node("tower")
-
 # Move the Baddie
 func _process(delta: float) -> void:
 	position.x = position.x + Globalvars.normalmovespeed

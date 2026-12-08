@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://nmbwejey3erb"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_c1fkk"]
+font_size = 30
+font_color = Color(0.18039216, 0.37254903, 1, 1)
+outline_size = 4
+
+[node name="statsbar3" type="CanvasLayer" unique_id=928666827]
+process_mode = 3
+
+[node name="scorereq" type="Label" parent="." unique_id=649170510]
+offset_top = 66.0
+offset_right = 455.0
+offset_bottom = 179.0
+text = "Here is the score needed to win the level"
+label_settings = SubResource("LabelSettings_c1fkk")
+
+[node name="healthstats" type="Label" parent="." unique_id=76649438]
+offset_right = 455.0
+offset_bottom = 113.0
+text = "Here is the health"
+label_settings = SubResource("LabelSettings_c1fkk")
+
+[node name="score" type="Label" parent="." unique_id=1574447983]
+offset_top = 33.0
+offset_right = 455.0
+offset_bottom = 146.0
+text = "Here is the score"
+label_settings = SubResource("LabelSettings_c1fkk")
