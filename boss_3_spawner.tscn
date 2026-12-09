@@ -4,8 +4,3 @@
 
 [node name="Boss3spawner" type="Node2D" unique_id=1983561477]
 script = ExtResource("1_t70py")
-
-[node name="Timer" type="Timer" parent="." unique_id=854635367]
-autostart = true
-
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

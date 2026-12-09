@@ -2,7 +2,7 @@ extends StaticBody2D
 
 var health = 50
 var score = 0
-var scorereq = 160
+var scorereq = 140
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

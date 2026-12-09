@@ -19,7 +19,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b82p8"]
-size = Vector2(589, 460)
+size = Vector2(476, 407)
 
 [sub_resource type="LabelSettings" id="LabelSettings_52aq1"]
 font_color = Color(1, 0, 0, 1)
@@ -35,7 +35,7 @@ frame_progress = 0.75715613
 flip_h = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=547183698]
-position = Vector2(-9.5, 42)
+position = Vector2(0, 40.5)
 shape = SubResource("RectangleShape2D_b82p8")
 
 [node name="Health" type="Label" parent="." unique_id=85679807]
@@ -47,4 +47,9 @@ text = "70"
 label_settings = SubResource("LabelSettings_52aq1")
 metadata/_edit_use_anchors_ = true
 
+[node name="Timer" type="Timer" parent="." unique_id=727577332]
+wait_time = 2.5
+autostart = true
+
 [connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
