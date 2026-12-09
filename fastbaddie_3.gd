@@ -4,7 +4,7 @@ var tower
 #basically the same as normal baddie except weaker but faster
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	tower = get_parent().get_parent().get_node("tower3")
+	tower = get_parent().get_parent().get_node("tower")
 
 # Move the Baddie
 func _process(delta: float) -> void:

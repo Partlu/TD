@@ -2,27 +2,15 @@
 
 [ext_resource type="Script" uid="uid://bqv85426sn6fk" path="res://main_menu.gd" id="1_7vrkn"]
 [ext_resource type="Texture2D" uid="uid://d3r1omhm77iua" path="res://Blue.png" id="2_fu7sn"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_q6bmp"]
-font_size = 116
-font_color = Color(0, 0, 0, 1)
-outline_size = 18
+[ext_resource type="Texture2D" uid="uid://dy34gamjr1msp" path="res://unnamed.png" id="3_fu7sn"]
 
 [node name="Main Menu" type="Node2D" unique_id=1768726670]
 script = ExtResource("1_7vrkn")
 
 [node name="Blue" type="Sprite2D" parent="." unique_id=563761168]
-position = Vector2(497.00003, 1021.5)
+position = Vector2(524, 983)
 scale = Vector2(41.4375, 66.46875)
 texture = ExtResource("2_fu7sn")
-
-[node name="Title" type="Label" parent="." unique_id=322649034]
-offset_left = 35.0
-offset_top = 606.0
-offset_right = 1028.0
-offset_bottom = 765.0
-text = "Walking Disasters"
-label_settings = SubResource("LabelSettings_q6bmp")
 
 [node name="Button" type="Button" parent="." unique_id=1163203235]
 offset_left = 211.0
@@ -41,6 +29,11 @@ offset_bottom = 1014.0
 theme_override_font_sizes/font_size = 63
 text = "Quit"
 metadata/_edit_use_anchors_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1767466785]
+position = Vector2(537.00006, 531)
+scale = Vector2(0.6244363, 0.6266911)
+texture = ExtResource("3_fu7sn")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
