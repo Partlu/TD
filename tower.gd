@@ -17,5 +17,4 @@ func _process(delta: float) -> void:
 	if health <= 0:
 		get_tree().change_scene_to_file("res://gameover.tscn")
 	if score >= scorereq:
-	#placeholder for level 2
-		get_tree().change_scene_to_file("res://win.tscn")
+		get_tree().change_scene_to_file("res://level_2.tscn")

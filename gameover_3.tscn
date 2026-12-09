@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://5au7x6wur0lw"]
+
+[ext_resource type="Script" uid="uid://cysakm0mijbml" path="res://gameover_3.gd" id="1_q7e4i"]
+[ext_resource type="Texture2D" uid="uid://wala0sgh6u8q" path="res://red.png" id="2_r6tse"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_c1fkk"]
+font_size = 116
+font_color = Color(1, 0, 0, 1)
+outline_size = 18
+
+[node name="gameover3" type="Node2D" unique_id=660228161]
+position = Vector2(-37, 571)
+script = ExtResource("1_q7e4i")
+
+[node name="Red" type="Sprite2D" parent="." unique_id=2076839052]
+position = Vector2(621.5, 408.99997)
+scale = Vector2(37.65625, 66.25)
+texture = ExtResource("2_r6tse")
+
+[node name="title" type="Label" parent="." unique_id=857048554]
+offset_left = 286.0
+offset_top = 150.0
+offset_right = 1328.0
+offset_bottom = 333.0
+text = "Game Over"
+label_settings = SubResource("LabelSettings_c1fkk")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="." unique_id=1334065975]
+offset_left = 283.0
+offset_top = 314.0
+offset_right = 905.0
+offset_bottom = 406.0
+theme_override_font_sizes/font_size = 63
+text = "Play Again?"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=1024292513]
+offset_left = 283.0
+offset_top = 425.0
+offset_right = 905.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 63
+text = "Back to menu"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button3" type="Button" parent="." unique_id=1509430743]
+offset_left = 283.0
+offset_top = 532.0
+offset_right = 905.0
+offset_bottom = 627.0
+theme_override_font_sizes/font_size = 63
+text = "Quit"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

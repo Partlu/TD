@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bhfjbb5dscmyk"]
+
+[ext_resource type="Script" uid="uid://cxp7he2w340y" path="res://fireball.gd" id="1_olwj8"]
+[ext_resource type="Texture2D" uid="uid://nsk36ls156dq" path="res://200px-MKDD_Fireball_M.png" id="2_wdani"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q6bmp"]
+size = Vector2(170, 113)
+
+[node name="Fireball" type="Area2D" unique_id=2081555178]
+script = ExtResource("1_olwj8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=79525004]
+position = Vector2(61.140053, 36.73947)
+rotation = 1.5707964
+scale = Vector2(0.68239474, 0.9239004)
+texture = ExtResource("2_wdani")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1045897658]
+position = Vector2(66, 29.5)
+shape = SubResource("RectangleShape2D_q6bmp")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="input_event" from="." to="." method="_on_input_event"]
