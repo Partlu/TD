@@ -9,7 +9,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if tower.score >= 1 and spawned == false:
+	if tower.score >= 100 and spawned == false:
 		var newboss = boss.instantiate()
 		add_child(newboss)
 		newboss.position.x = 200
