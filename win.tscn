@@ -1,36 +1,15 @@
 [gd_scene format=3 uid="uid://c85virpxreejk"]
 
-[ext_resource type="Script" uid="uid://dwcwashicc8nn" path="res://win.gd" id="1_hgi8f"]
-[ext_resource type="Texture2D" uid="uid://whdqh7d3wqnt" path="res://green.png" id="2_tmki8"]
+[ext_resource type="Script" uid="uid://bleuy4110au4s" path="res://next_level_botton.gd" id="1_hgi8f"]
+[ext_resource type="PackedScene" uid="uid://c85virpxreejk" path="res://win.tscn" id="2_tmki8"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_yblwc"]
-font_size = 116
-font_color = Color(0, 0.9490196, 0, 1)
-outline_size = 18
+[node name="Win" unique_id=1448558268 instance=ExtResource("2_tmki8")]
 
-[node name="Win" type="Node2D" unique_id=1448558268]
-script = ExtResource("1_hgi8f")
-
-[node name="Green" type="Sprite2D" parent="." unique_id=174801050]
-position = Vector2(541, 963)
-scale = Vector2(33.8125, 60.1875)
-texture = ExtResource("2_tmki8")
-
-[node name="Title" type="Label" parent="." unique_id=1687768911]
-offset_left = 269.0
-offset_top = 608.0
-offset_right = 765.0
-offset_bottom = 767.0
-text = "You Win!"
-label_settings = SubResource("LabelSettings_yblwc")
-
-[node name="Button" type="Button" parent="." unique_id=279468682]
-offset_left = 211.0
-offset_top = 791.0
+[node name="next level botton" type="Button" parent="." index="3" unique_id=1761419701]
+custom_minimum_size = Vector2(20, 20)
+offset_left = 217.0
+offset_top = 911.0
 offset_right = 833.0
-offset_bottom = 886.0
-theme_override_font_sizes/font_size = 63
-text = "Back to menu"
-metadata/_edit_use_anchors_ = true
-
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+offset_bottom = 1016.0
+text = "Next Level"
+script = ExtResource("1_hgi8f")

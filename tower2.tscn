@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://ci67mv7yokkvn"]
 
-[ext_resource type="Script" uid="uid://ckskvcnbuy3kd" path="res://tower.gd" id="1_i01uh"]
+[ext_resource type="Script" uid="uid://wuqwccgjrfva" path="res://tower_2.gd" id="1_i01uh"]
 [ext_resource type="Texture2D" uid="uid://cjgccfdqrw7ad" path="res://castle-towers-high-png.png" id="2_i01uh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c1fkk"]
 size = Vector2(493.5, 670.0498)
 
-[node name="tower" type="StaticBody2D" unique_id=674336662]
+[node name="tower2" type="StaticBody2D" unique_id=674336662]
 process_mode = 3
 position = Vector2(176, 309)
 scale = Vector2(1, 2.91)
