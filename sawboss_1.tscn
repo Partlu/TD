@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dtkjxgp31lu57"]
 
-[ext_resource type="Script" uid="uid://oyv1qe7abiuo" path="res://boss_1.gd" id="1_862o1"]
+[ext_resource type="Script" uid="uid://c5wcfsiovyh03" path="res://sawboss_1.gd" id="1_862o1"]
 [ext_resource type="Texture2D" uid="uid://0ya47ho4o3uh" path="res://saw_a.png" id="2_xpom2"]
 [ext_resource type="Texture2D" uid="uid://b0cr6nn6csw6e" path="res://saw_b.png" id="3_mb067"]
 

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d4ajdkb21xgv5"]
 
-[ext_resource type="Script" uid="uid://4k1hfdm0ygb0" path="res://fastspawner.gd" id="1_2qijr"]
+[ext_resource type="Script" uid="uid://id438d32373x" path="res://fastspawner_3.gd" id="1_2qijr"]
 
 [node name="Fastspawner3" type="Node2D" unique_id=573161694]
 script = ExtResource("1_2qijr")

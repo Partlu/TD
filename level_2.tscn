@@ -12,7 +12,7 @@
 
 [node name="level2" type="Node2D" unique_id=1702048131]
 
-[node name="GivesSenseDepthTextureResemblingOceanWavesFlowingDesertLandscapeIllustrationShowingVibrantSunsetOver466786258" type="Sprite2D" parent="." unique_id=329703422]
+[node name="Background" type="Sprite2D" parent="." unique_id=329703422]
 position = Vector2(584, 977.99994)
 scale = Vector2(1.49125, 4.407718)
 texture = ExtResource("1_jg0dc")

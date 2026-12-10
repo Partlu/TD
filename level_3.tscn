@@ -1,5 +1,37 @@
 [gd_scene format=3 uid="uid://c4v6k570dvmrq"]
 
-[ext_resource type="PackedScene" uid="uid://c4v6k570dvmrq" path="res://level_3.tscn" id="1_ayd5w"]
+[ext_resource type="Texture2D" uid="uid://d25kkgm1cwvfn" path="res://istockphoto-2162950738-612x612.jpg" id="1_liaj6"]
+[ext_resource type="PackedScene" uid="uid://62q1bnee710q" path="res://tower_3.tscn" id="2_b60u5"]
+[ext_resource type="PackedScene" uid="uid://c76dkmy3cabog" path="res://spawner_3.tscn" id="3_kmy7e"]
+[ext_resource type="PackedScene" uid="uid://cudxsxutkwxjc" path="res://bossspawner_3.tscn" id="4_833wy"]
+[ext_resource type="PackedScene" uid="uid://d4ajdkb21xgv5" path="res://fastspawner_3.tscn" id="5_ghrvs"]
+[ext_resource type="PackedScene" uid="uid://ckwxhu5alw2od" path="res://slowspawner_3.tscn" id="6_jvy75"]
+[ext_resource type="PackedScene" uid="uid://c2mbgvth5qy48" path="res://boss_3_spawner.tscn" id="7_g0tlw"]
+[ext_resource type="PackedScene" uid="uid://cmp41a2no1i2" path="res://menu_3.tscn" id="8_keufu"]
+[ext_resource type="PackedScene" uid="uid://nmbwejey3erb" path="res://statsbar_3.tscn" id="9_joegk"]
 
-[node name="Level3" unique_id=1727786643 instance=ExtResource("1_ayd5w")]
+[node name="level3" type="Node2D" unique_id=316181053]
+
+[node name="Istockphoto2162950738612x612" type="Sprite2D" parent="." unique_id=1026052262]
+position = Vector2(540.00006, 961.00006)
+scale = Vector2(1.764706, 7.813009)
+texture = ExtResource("1_liaj6")
+
+[node name="tower3" parent="." unique_id=674336662 instance=ExtResource("2_b60u5")]
+position = Vector2(965, 202)
+
+[node name="Spawner3" parent="." unique_id=2116658394 instance=ExtResource("3_kmy7e")]
+
+[node name="Bossspawner3" parent="." unique_id=1983561477 instance=ExtResource("4_833wy")]
+
+[node name="Fastspawner3" parent="." unique_id=573161694 instance=ExtResource("5_ghrvs")]
+
+[node name="Slowspawner3" parent="." unique_id=1328803410 instance=ExtResource("6_jvy75")]
+
+[node name="Boss3spawner" parent="." unique_id=365205620 instance=ExtResource("7_g0tlw")]
+
+[node name="menu3" parent="." unique_id=1368585851 instance=ExtResource("8_keufu")]
+visible = false
+
+[node name="statsbar3" parent="." unique_id=928666827 instance=ExtResource("9_joegk")]
+unique_name_in_owner = true

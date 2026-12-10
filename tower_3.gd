@@ -2,7 +2,7 @@ extends StaticBody2D
 
 var health = 50
 var score = 0
-var scorereq = 1
+var scorereq = 100
 var finalreached = false
 var spawnertimer
 var slowspawnertimer
