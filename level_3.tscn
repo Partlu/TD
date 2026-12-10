@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://ckwxhu5alw2od" path="res://slowspawner_3.tscn" id="6_6p2dc"]
 [ext_resource type="PackedScene" uid="uid://d4ajdkb21xgv5" path="res://fastspawner_3.tscn" id="7_fmu3g"]
 [ext_resource type="PackedScene" uid="uid://c2mbgvth5qy48" path="res://boss_3_spawner.tscn" id="8_7ds5r"]
+[ext_resource type="PackedScene" uid="uid://cudxsxutkwxjc" path="res://bossspawner_3.tscn" id="9_liaj6"]
 
 [node name="Level3" type="Node2D" unique_id=1727786643]
 
@@ -32,3 +33,5 @@ visible = false
 [node name="Fastspawner3" parent="." unique_id=573161694 instance=ExtResource("7_fmu3g")]
 
 [node name="Boss3spawner" parent="." unique_id=1983561477 instance=ExtResource("8_7ds5r")]
+
+[node name="SawBossspawner3" parent="." unique_id=766862170 instance=ExtResource("9_liaj6")]
