@@ -38,8 +38,8 @@ func _on_slowenemies_pressed() -> void:
 		$Panel/VBoxContainer/slowenemies.disabled = true
 
 func _on_slowspawn_pressed() -> void:
-	if tower.score >= 50 and purchasedslowspawn == 0:
-		tower.score -= 50
+	if tower.score >= 0 and purchasedslowspawn == 0:
+		tower.score -= 0
 		purchasedslowspawn += 1
 		Globalvars.spawntimerpurchase = true
 		spawnertimer.wait_time += 1.5

@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dtkjxgp31lu57"]
+
+[ext_resource type="Script" uid="uid://oyv1qe7abiuo" path="res://boss_1.gd" id="1_862o1"]
+[ext_resource type="Texture2D" uid="uid://0ya47ho4o3uh" path="res://saw_a.png" id="2_xpom2"]
+[ext_resource type="Texture2D" uid="uid://b0cr6nn6csw6e" path="res://saw_b.png" id="3_mb067"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q6bmp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xpom2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mb067")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q6bmp"]
+size = Vector2(196, 209)
+
+[sub_resource type="LabelSettings" id="LabelSettings_q6bmp"]
+font_size = 40
+font_color = Color(1, 0, 0, 1)
+
+[node name="Sawboss1" type="Area2D" unique_id=216087625]
+script = ExtResource("1_862o1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=25286064]
+position = Vector2(1.5258789e-05, 0)
+scale = Vector2(3.03125, 3.25)
+sprite_frames = SubResource("SpriteFrames_q6bmp")
+autoplay = "default"
+frame_progress = 0.043677706
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1803938645]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_q6bmp")
+
+[node name="Health" type="Label" parent="." unique_id=1966902111]
+offset_left = -23.0
+offset_top = -147.0
+offset_right = 23.0
+offset_bottom = -92.0
+text = "35"
+label_settings = SubResource("LabelSettings_q6bmp")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="input_event" from="." to="." method="_on_input_event"]
