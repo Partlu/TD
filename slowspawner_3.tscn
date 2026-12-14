@@ -6,7 +6,7 @@
 script = ExtResource("1_awi5l")
 
 [node name="Timeforslowguys" type="Timer" parent="." unique_id=726826259]
-wait_time = 4.5
+wait_time = 2.5
 autostart = true
 
 [connection signal="timeout" from="Timeforslowguys" to="." method="_on_timeforslowguys_timeout"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://g66o83q0nw24"]
 
-[ext_resource type="Script" uid="uid://cdxmieookyo5l" path="res://normalbaddie.gd" id="1_cqsn7"]
+[ext_resource type="Script" uid="uid://ywajnk7fkr8m" path="res://normalbaddie_2.gd" id="1_cqsn7"]
 [ext_resource type="Texture2D" uid="uid://qwxppwnukprw" path="res://character_purple_walk_a.png" id="2_ou3xu"]
 [ext_resource type="Texture2D" uid="uid://v31tgyglo50b" path="res://character_purple_walk_b.png" id="3_mbnpq"]
 
