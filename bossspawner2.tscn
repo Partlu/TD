@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ccx5336wpmohh"]
 
-[ext_resource type="Script" uid="uid://dkwserxwivxcs" path="res://bossspawner.gd" id="1_q3fbv"]
+[ext_resource type="Script" uid="uid://b6ixb52aiv7mc" path="res://bossspawner_2.gd" id="1_q3fbv"]
 
 [node name="Bossspawner" type="Node2D" unique_id=1983561477]
 script = ExtResource("1_q3fbv")

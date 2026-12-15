@@ -9,12 +9,9 @@ var slowspawnertimer
 var fastspawnertimer
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	if Globalvars.normalmovespeed > 5:
-		Globalvars.normalmovespeed == 5
-	if Globalvars.slowmovespeed > 3.5:
-		Globalvars.slowmovespeed = 3.5
-	if Globalvars.fastmovespeed > 7.5:
-		Globalvars.fastmovespeed = 7.5
+	Globalvars.normalmovespeed = 5
+	Globalvars.slowmovespeed = 3.5
+	Globalvars.fastmovespeed = 7.5
 	spawnertimer = get_parent().get_node("Spawner3/Timer")
 	slowspawnertimer = get_parent().get_node("Slowspawner3/Timeforslowguys")
 	fastspawnertimer = get_parent().get_node("Fastspawner3/Timer")
