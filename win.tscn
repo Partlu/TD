@@ -1,15 +1,52 @@
 [gd_scene format=3 uid="uid://c85virpxreejk"]
 
-[ext_resource type="Script" uid="uid://bleuy4110au4s" path="res://next_level_botton.gd" id="1_hgi8f"]
-[ext_resource type="PackedScene" uid="uid://c85virpxreejk" path="res://win.tscn" id="2_tmki8"]
+[ext_resource type="Script" uid="uid://dwcwashicc8nn" path="res://win.gd" id="1_tmki8"]
+[ext_resource type="Texture2D" uid="uid://whdqh7d3wqnt" path="res://green.png" id="2_yblwc"]
+[ext_resource type="Texture2D" uid="uid://dnchspnqfucmr" path="res://85F9565D-6EAC-4C66-B2F3-C146BC1C71AD.png" id="3_u4bre"]
 
-[node name="Win" unique_id=1448558268 instance=ExtResource("2_tmki8")]
+[sub_resource type="LabelSettings" id="LabelSettings_q6bmp"]
+font_size = 116
+font_color = Color(0, 0, 0, 1)
 
-[node name="next level botton" type="Button" parent="." index="3" unique_id=1761419701]
-custom_minimum_size = Vector2(20, 20)
-offset_left = 217.0
-offset_top = 911.0
-offset_right = 833.0
-offset_bottom = 1016.0
-text = "Next Level"
-script = ExtResource("1_hgi8f")
+[node name="win" type="Node2D" unique_id=660228161]
+position = Vector2(-37, 571)
+script = ExtResource("1_tmki8")
+
+[node name="Green" type="Sprite2D" parent="." unique_id=2076839052]
+position = Vector2(621.5, 408.99997)
+scale = Vector2(37.65625, 66.25)
+texture = ExtResource("2_yblwc")
+
+[node name="Label" type="Label" parent="." unique_id=1619953967]
+offset_left = 337.0
+offset_top = 246.0
+offset_right = 828.0
+offset_bottom = 404.0
+text = "You Win!"
+label_settings = SubResource("LabelSettings_q6bmp")
+
+[node name="Button2" type="Button" parent="." unique_id=1024292513]
+offset_left = 283.0
+offset_top = 425.0
+offset_right = 905.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 63
+text = "Back to menu"
+metadata/_edit_use_anchors_ = true
+
+[node name="Button3" type="Button" parent="." unique_id=1509430743]
+offset_left = 283.0
+offset_top = 532.0
+offset_right = 905.0
+offset_bottom = 627.0
+theme_override_font_sizes/font_size = 63
+text = "Quit"
+metadata/_edit_use_anchors_ = true
+
+[node name="image" type="Sprite2D" parent="." unique_id=721984484]
+position = Vector2(546, 14)
+scale = Vector2(0.5885417, 0.6503906)
+texture = ExtResource("3_u4bre")
+
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
