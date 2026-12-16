@@ -46,3 +46,7 @@ func _on_slowspawn_pressed() -> void:
 		fastspawnertimer.wait_time += 1.5
 	if purchasedslowspawn == 1:
 		$Panel/VBoxContainer/slowspawn.disabled = true
+
+
+func _on_off_pressed() -> void:
+	get_tree().quit()
