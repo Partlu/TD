@@ -21,6 +21,7 @@ texture = ExtResource("1_jg0dc")
 position = Vector2(996, 286.99997)
 
 [node name="Pausebuttonfortouchscreen" parent="." unique_id=11886728 instance=ExtResource("3_15wb7")]
+process_mode = 3
 position = Vector2(952, 1686)
 
 [node name="Spawner" parent="." unique_id=2116658394 instance=ExtResource("4_eoq84")]
